@@ -1,6 +1,10 @@
 @import 'utils';
 @import 'fonts';
 @import 'typography';
+@import './helpers/container';
+@import './blocks/page';
+@import './blocks/header';
+@import './blocks/section-title';
 
 body {
   background: $c-gray;
